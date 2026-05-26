@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+title: "Helix AI Orchestrator"
+message: "If you use this software, please cite the associated research papers."
+type: software
+authors:
+  - family-names: Shen
+    given-names: Yongliang
+  - family-names: Song
+    given-names: Kaitao
+  - family-names: Tan
+    given-names: Xu
+  - family-names: Li
+    given-names: Dongsheng
+  - family-names: Lu
+    given-names: Weiming
+  - family-names: Zhuang
+    given-names: Yueting
+repository-code: "https://github.com/your-org/helix"
+license: MIT
+keywords:
+  - large-language-models
+  - agent-orchestration
+  - multi-modal-ai
+  - task-automation
+  - huggingface
+references:
+  - type: conference-paper
+    title: "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in HuggingFace"
+    year: 2023
+    conference:
+      name: "Advances in Neural Information Processing Systems (NeurIPS)"
+    authors:
+      - family-names: Shen
+        given-names: Yongliang
+      - family-names: Song
+        given-names: Kaitao
+      - family-names: Tan
+        given-names: Xu
+      - family-names: Li
+        given-names: Dongsheng
+      - family-names: Lu
+        given-names: Weiming
+      - family-names: Zhuang
+        given-names: Yueting
