@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # Helix AI Orchestrator
 
@@ -8,7 +8,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776ab.svg?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-HuggingFace%20Space-orange?style=for-the-badge)](https://huggingface.co/spaces/microsoft/HuggingGPT)
-[![CI](https://img.shields.io/github/actions/workflow/status/m-shamim09/helix/ci.yml?style=for-the-badge&label=CI)](https://github.com/m-shamim09/Helix-AI-Orchestrator)
+[![CI](https://img.shields.io/github/actions/workflow/status/taha-codes09/helix/ci.yml?style=for-the-badge&label=CI)](https://github.com/taha-codes09/Helix-AI-Orchestrator)
 
 *Seamlessly bridge LLM reasoning with hundreds of expert AI models — plan, select, execute, and respond autonomously.*
 
@@ -178,7 +178,7 @@ For `src/core/configs/config.lite.yaml`:
 ### 1. Clone & Configure
 
 ```bash
-git clone https://github.com/m-shamim09/Helix-AI-Orchestrator
+git clone https://github.com/taha-codes09/Helix-AI-Orchestrator
 cd helix
 ```
 
@@ -410,8 +410,8 @@ If helix benefits your research, please cite the foundational works:
 
 We welcome contributions of all kinds. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
-- 🐛 **Bug Reports** → [Open an Issue](https://github.com/m-shamim09/Helix-AI-Orchestrator)
-- 💡 **Feature Requests** → [Open a Discussion](https://github.com/m-shamim09/Helix-AI-Orchestrator)
+- 🐛 **Bug Reports** → [Open an Issue](https://github.com/taha-codes09/Helix-AI-Orchestrator)
+- 💡 **Feature Requests** → [Open a Discussion](https://github.com/taha-codes09/Helix-AI-Orchestrator)
 - 🔒 **Security Vulnerabilities** → See [SECURITY.md](SECURITY.md)
 
 ---
